@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>PageMate</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>📖 PageMate</h1>
+    <button id="settingsToggle" title="설정">⚙️</button>
+  </header>
+
+  <!-- 설정 패널 (API 키, 모델) -->
+  <section id="settingsPanel" class="hidden">
+    <label for="apiKey">Claude API 키</label>
+    <input type="password" id="apiKey" placeholder="sk-ant-..." autocomplete="off" />
+    <label for="modelSelect">모델</label>
+    <select id="modelSelect">
+      <option value="claude-opus-4-8">Claude Opus 4.8 (기본 · 최고 품질)</option>
+      <option value="claude-sonnet-5">Claude Sonnet 5 (균형)</option>
+      <option value="claude-haiku-4-5">Claude Haiku 4.5 (빠름 · 저렴)</option>
+    </select>
+    <button id="saveSettings">저장</button>
+    <p class="hint">키는 이 브라우저의 확장 저장소에만 보관됩니다.</p>
+  </section>
+
+  <!-- 작업 버튼 -->
+  <section id="actions">
+    <button id="btnSummarize" class="action-btn">📝 요약하기</button>
+    <button id="btnTranslate" class="action-btn">🌐 번역하기</button>
+  </section>
+
+  <section id="askSection">
+    <input type="text" id="questionInput" placeholder="이 페이지에 대해 질문해 보세요" />
+    <button id="btnAsk" class="action-btn">💬 질문하기</button>
+  </section>
+
+  <!-- 상태 / 결과 -->
+  <div id="status" class="hidden"></div>
+  <article id="result" class="hidden"></article>
+
+  <!-- 최근 기록 -->
+  <section id="historySection">
+    <div class="history-header">
+      <h2>최근 기록</h2>
+      <button id="clearHistory" title="기록 삭제">🗑️</button>
+    </div>
+    <ul id="historyList"></ul>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  font-family: "Segoe UI", "Malgun Gothic", sans-serif;
+  font-size: 14px;
+  color: #1f2430;
+  background: #f7f8fa;
+  padding: 14px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 18px;
+}
+
+#settingsToggle,
+#clearHistory {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* 설정 패널 */
+#settingsPanel {
+  background: #fff;
+  border: 1px solid #e2e5ea;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#settingsPanel label {
+  font-weight: 600;
+  font-size: 12px;
+  color: #555c6b;
+}
+
+#settingsPanel input,
+#settingsPanel select {
+  padding: 8px;
+  border: 1px solid #d4d8df;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+#saveSettings {
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #4056d6;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 11px;
+  color: #8a90a0;
+}
+
+/* 작업 버튼 */
+#actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d4d8df;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.action-btn:hover {
+  background: #eef1ff;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#askSection {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+#questionInput {
+  flex: 1;
+  padding: 9px;
+  border: 1px solid #d4d8df;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+#btnAsk {
+  flex: none;
+  width: auto;
+  padding: 9px 12px;
+}
+
+/* 상태 / 결과 */
+#status {
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff7e0;
+  color: #7a5b00;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+#status.error {
+  background: #ffe5e5;
+  color: #a12020;
+}
+
+#result {
+  background: #fff;
+  border: 1px solid #e2e5ea;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 320px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+
+/* 기록 */
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+#historySection h2 {
+  font-size: 13px;
+  color: #555c6b;
+}
+
+#historyList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#historyList li {
+  background: #fff;
+  border: 1px solid #e9ebf0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+#historyList li:hover {
+  background: #eef1ff;
+}
+
+#historyList .item-title {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#historyList .item-meta {
+  color: #8a90a0;
+  font-size: 11px;
+  margin-top: 2px;
+}
